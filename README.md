@@ -8,7 +8,7 @@ I'm a California attorney who builds my own hardware and software. Most of what 
 
 Philia is my boat instrument panel. It is a web page served by an ESP32-S3 over the board’s own Wi-Fi, and I open it on my phone. The screenshot shows it running on my phone. This later ESP32-S3 version is the one that works. I am still refining it, and not every gauge is perfect yet. The earlier Raspberry Pi Pico attempts did not work.
 
-The code is in [little-dipper-gauges](https://github.com/phillipbrose/little-dipper-gauges). A full parts and wiring list is in that repository’s [HARDWARE.md](https://github.com/phillipbrose/little-dipper-gauges/blob/main/HARDWARE.md).
+The code is in [little-dipper-gauges](https://github.com/phillipbrose/little-dipper-gauges). A full parts and wiring list is in that repository’s [HARDWARE.md](https://github.com/phillipbrose/little-dipper-gauges/blob/diesel-heater/HARDWARE.md).
 
 - **Engine gauge over WiFi:** an ESP32-based gauge that sends engine readings to the app.
 - **Fuel:** left and right tank gauges, with readings from the analog senders and from digital sensors shown side by side.
