@@ -6,17 +6,34 @@ I'm a California attorney who builds my own hardware and software. Most of what 
 
 <img src="philia-gauges.png" alt="Philia boat gauges app running on my phone, with left and right gas tank gauges and a battery voltage gauge" width="320" align="right">
 
-Philia is my boat instrument panel. It runs on my phone and reads sensors on the boat over WiFi. The screenshot shows it running live.
+Philia is my boat instrument panel. It is a web page served by an ESP32-S3 over the board’s own Wi-Fi, and I open it on my phone. The screenshot shows it running on my phone. This later ESP32-S3 version is the one that works. I am still refining it, and not every gauge is perfect yet. The earlier Raspberry Pi Pico attempts did not work.
+
+The code is in [little-dipper-gauges](https://github.com/phillipbrose/little-dipper-gauges). A full parts and wiring list is in that repository’s [HARDWARE.md](https://github.com/phillipbrose/little-dipper-gauges/blob/main/HARDWARE.md).
 
 - **Engine gauge over WiFi:** an ESP32-based gauge that sends engine readings to the app.
 - **Fuel:** left and right tank gauges, with readings from the analog senders and from digital sensors shown side by side.
-- **Water and black water:** tank level gauges for the fresh-water and black-water tanks.
+- **Water and black water:** tank level gauges for the fresh-water and black-water tanks (planned).
 - **Battery voltage:** a volts gauge for the electrical system.
 - **Diagnostics and settings:** tabs for checking sensors and configuring the gauges.
+
+**Parts and software**
+
+- Lonely Binary ESP32-S3 Gold (N16R8), after I scrapped a classic ESP32 clone that failed
+- The boat’s existing Faria tachometer, temperature, oil, and fuel gauges
+- Holley fuel-level senders, read through 0–25 V divider modules
+- A PC817 optocoupler for the tach signal
+- A 12 V to 5 V USB-C supply, in a weatherproof box
+- Arduino IDE 2.x and the Espressif ESP32 core
+- OpenCPN, for NMEA to the VHF (work in progress)
+- Earlier Pico W attempts (MSD coil, ACS712, Holley, Mopar senders) that did not work
 
 <br clear="right">
 
 <img src="gauge-panel.jpg" alt="Front of the gauge panel" width="360"> <img src="gauge-panel-wiring.jpg" alt="Wiring behind the gauge panel running to controller boards inside the enclosure" width="360">
+
+<img src="gauge-panel-live.gif" alt="The gauge panel live, with the tachometer and oil pressure needles rising" width="360">
+
+*The gauge panel live: the tachometer climbs from about 800 to 1,000 RPM and the oil pressure rises with it.*
 
 *Left: the gauge panel, with a Faria tachometer, engine temperature, oil pressure, and left and right fuel gauges. Right: behind the panel, the gauge wiring runs to the controller boards inside the enclosure.*
 
@@ -30,7 +47,7 @@ Philia is my boat instrument panel. It runs on my phone and reads sensors on the
 
 ## Boat communications
 
-I'm also working on improving the boat's other communications systems.
+I'm also working on improving the boat's other communications systems. The plan is to feed OpenCPN into the VHF radio’s NMEA input, feed a GPS into the VHF as well, and use Starlink with an OpenWrt router. That work is still in progress.
 
 ## Mobile law office
 
