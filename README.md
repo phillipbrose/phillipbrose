@@ -16,6 +16,18 @@ Philia is my boat instrument panel. It runs on my phone and reads sensors on the
 
 <br clear="right">
 
+<img src="gauge-panel.jpg" alt="Front of the gauge panel" width="360"> <img src="gauge-panel-wiring.jpg" alt="Wiring behind the gauge panel running to controller boards inside the enclosure" width="360">
+
+*Left: the gauge panel, with a Faria tachometer, engine temperature, oil pressure, and left and right fuel gauges. Right: behind the panel, the gauge wiring runs to the controller boards inside the enclosure.*
+
+<img src="gauge-wiring-converters.jpg" alt="Inside the gauge enclosure: wiring on the back of the gauges and two 12V/24V-to-5V USB-C DC-DC converters" width="360">
+
+*Inside the enclosure: the wiring on the back of the gauges, with two 12V/24V-to-5V USB-C DC-DC converters mounted at the top.*
+
+<img src="engine-compartment.jpg" alt="The boat's engine compartment with its wiring" width="300">
+
+*The engine compartment.*
+
 ## Boat communications
 
 I'm also working on improving the boat's other communications systems.
