@@ -53,6 +53,10 @@ I also drew wiring diagrams for the gauges: [WIRING.md](https://github.com/phill
 
 I'm also working on improving the boat's other communications systems. The plan is to feed OpenCPN into the VHF radio’s NMEA input, feed a GPS into the VHF as well, and use Starlink with an OpenWrt router. That work is still in progress.
 
+## Local AI workstation
+
+I'm repurposing my 2019 computer hardware into a local AI server to test how efficiently older hardware can run newer models. The parts list, software plan, and build log are in [local-ai-workstation](https://github.com/phillipbrose/local-ai-workstation).
+
 ## Mobile law office
 
 I build applications for my mobile law office using Raspberry Pi Pico, ESP32, and other hardware.
