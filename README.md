@@ -10,6 +10,10 @@ Philia is my boat instrument panel. It is a web page served by an ESP32-S3 over 
 
 The code is in [little-dipper-gauges](https://github.com/phillipbrose/little-dipper-gauges). A full parts and wiring list is in that repository’s [HARDWARE.md](https://github.com/phillipbrose/little-dipper-gauges/blob/diesel-heater/HARDWARE.md).
 
+I also drew wiring diagrams for the gauges: [WIRING.md](https://github.com/phillipbrose/little-dipper-gauges/blob/diesel-heater/WIRING.md).
+
+<img src="https://raw.githubusercontent.com/phillipbrose/little-dipper-gauges/diesel-heater/wiring/01-system-overview.png" alt="Wiring overview of the Philia boat gauges: senders through dividers to the ESP32-S3, with a phone over WiFi" width="600">
+
 - **Engine gauge over WiFi:** an ESP32-based gauge that sends engine readings to the app.
 - **Fuel:** left and right tank gauges, with readings from the analog senders and from digital sensors shown side by side.
 - **Water and black water:** tank level gauges for the fresh-water and black-water tanks (planned).
